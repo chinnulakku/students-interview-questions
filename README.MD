@@ -1,4 +1,5 @@
-# Interview Questions
+q!wq
+/usr/bin/bash: line 1: wq: command not found
 
 ## Terraform
 
@@ -173,4 +174,4 @@ Questions from Interview I have faced
 77. Explain the azure key valuts
 78. How to build a application using azure service
 79. how to integrate the azure functions
-80. Explain azure databricks and data leaks
+80. Explain azure databricks and data leak
